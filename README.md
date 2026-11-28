@@ -2,7 +2,7 @@
 
 > 元芳，你怎么看？ · Yuanfang, what do you think?
 
-Yuanfang is a design for a personal AI assistant that stays with you when you switch models. The browser is where you talk to Yuanfang. Middleware on your own server keeps your conversations, profile, and task state. The LLM supplies reasoning; it isn't the home of your assistant.
+Yuanfang is a user-owned assistant designed to stay with you across models and interfaces. The browser is its first interface. Middleware on your own server keeps your conversations, profile, and task state. The LLM supplies reasoning; it isn't the home of your assistant.
 
 **Status:** Product requirements, not a working release. The first interface is web-only. Mobile is a possible later client.
 
